@@ -10,3 +10,4 @@ Ethernet Card: Realtek RTL8111H
 Wifi/BT Card: none
 Touchpad and touch display devices: none
 BIOS revision: X79GAA01
+Fix for macOS not installing: May you need to turn on SSDT PM and HEDF, after installing it - turn off. yes, could be because of bad config, but this is my first hackintosh
